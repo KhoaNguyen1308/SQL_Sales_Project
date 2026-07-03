@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project showcases my SQL skills through the analysis of a retail sales database using PostgreSQL. The objective is not only to answer business questions but also to demonstrate practical SQL techniques commonly used by Data Analysts and Business Intelligence professionals.
+This project is a practice portfolio project designed to develop and demonstrate my SQL skills. Using a retail sales database, I explored common business questions while learning how to write clean, efficient, and analytical SQL queries in PostgreSQL.
 
 The project progresses from exploratory sales analysis to comprehensive customer and product reporting, using industry-standard analytical SQL.
 
@@ -191,15 +191,13 @@ Throughout this project I applied:
 ## Tools
 
 - PostgreSQL
-- SQL
-- Git
-- GitHub
+- VSCode
 
 ---
 
 ## Key Takeaways
 
-This project demonstrates my ability to:
+Though this project, I improved my ability to:
 
 - Write clean, readable, and maintainable SQL
 - Analyze transactional sales data
@@ -212,7 +210,4 @@ This project demonstrates my ability to:
 ## Author
 
 **Đăng Khoa Nguyễn**
-
-Master's Graduate in Economics | Aspiring Data Analyst
-
 Feel free to explore the SQL scripts and provide feedback.
